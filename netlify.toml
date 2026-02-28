@@ -1,0 +1,4 @@
+[build]
+  publish = "site"
+
+# Static site; no build command needed.
